@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Merry Christmas My Love ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #b30000, #ff4d4d);
+      font-family: 'Poppins', sans-serif;
+      color: white;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.12);
+      backdrop-filter: blur(10px);
+      padding: 40px 30px;
+      max-width: 420px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      margin-bottom: 5px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 300;
+      margin-bottom: 25px;
+    }
+
+    .poem {
+      font-size: 15px;
+      line-height: 1.7;
+      margin-bottom: 25px;
+    }
+
+    .sign {
+      font-size: 14px;
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+
+    button {
+      background: white;
+      color: #b30000;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 30px;
+      font-size: 15px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background: #ffe6e6;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>Merry Christmas</h1>
+    <h2>My Love ❤️</h2>
+
+    <p class="poem">
+      Even when miles try to keep us apart,<br>
+      You quietly live inside my heart.<br>
+      Christmas feels warmer, nights feel bright,<br>
+      Because loving you feels endlessly right.
+    </p>
+
+    <p class="poem">
+      You are my comfort, my safe little place,<br>
+      My favourite smile, my calm in chaos pace.<br>
+      If love had a shape, a colour, a view,<br>
+      It would look, feel, and breathe just like you.
+    </p>
+
+    <p class="sign">
+      Forever yours,<br>
+      ❤️
+    </p>
+
+    <button onclick="closeGift()">Close</button>
+  </div>
+
+  <script>
+    function closeGift() {
+      document.body.innerHTML = `
+        <div style="
+          min-height:100vh;
+          display:flex;
+          justify-content:center;
+          align-items:center;
+          background:linear-gradient(135deg,#b30000,#ff4d4d);
+          color:white;
+          font-family:'Playfair Display',serif;
+          font-size:28px;
+          text-align:center;
+        ">
+          I Love You ❤️
+        </div>
+      `;
+    }
+  </script>
+
+</body>
+</html>
